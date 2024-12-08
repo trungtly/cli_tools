@@ -121,3 +121,5 @@ if __name__ == '__main__':
 # ID resolution across all output
 
 # Thread and context window fetching
+
+# Conversation search with overlap detection
