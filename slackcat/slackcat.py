@@ -123,3 +123,5 @@ if __name__ == '__main__':
 # Thread and context window fetching
 
 # Conversation search with overlap detection
+
+# Markdown output formatting
