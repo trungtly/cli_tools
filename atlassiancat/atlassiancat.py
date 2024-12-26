@@ -45,3 +45,5 @@ if __name__ == "__main__":
     main()
 
 # Jira and Confluence search with pagination
+
+# Issue and page retrieval
