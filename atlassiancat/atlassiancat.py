@@ -47,3 +47,5 @@ if __name__ == "__main__":
 # Jira and Confluence search with pagination
 
 # Issue and page retrieval
+
+# User, project, space info
