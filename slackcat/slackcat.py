@@ -555,7 +555,7 @@ def cmd_search(args):
 def cmd_conversations(args):
     """Execute conversations command"""
     if args.query_or_url.startswith('http'):
-        # Parse Slack URL (handles thread_ts param): https://workspace.slack.com/archives/C123/p1234567890123456?thread_ts=...
+        # Parse Slack URL (handles thread_ts param and output file): https://workspace.slack.com/archives/C123/p1234567890123456?thread_ts=...
         match = re.search(r'/archives/([A-Z0-9]+)/p(\d+)', args.query_or_url)
         if not match:
             print("Invalid Slack URL format", file=sys.stderr)
