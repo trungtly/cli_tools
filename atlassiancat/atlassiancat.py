@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""atlassiancat - Atlassian Read-Only CLI"""
+"""atlassiancat - Atlassian Read-Only CLI
+
+A minimal CLI for reading Jira issues, Confluence pages, and asking Rovo AI."""
 
 import argparse
 import base64
