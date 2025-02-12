@@ -56,3 +56,8 @@ Get tokens from Chrome DevTools:
 - Read-only, no posting or modifications
 - Uses browser session tokens, not OAuth app tokens
 - Tokens expire on logout, refresh from DevTools
+
+## Rate Limits
+
+Browser session tokens have separate, more lenient rate limits than official Slack apps.
+Current delays: 0.3s between thread fetches, 3s between search pages.
