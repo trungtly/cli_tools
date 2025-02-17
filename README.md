@@ -39,7 +39,7 @@ Search Jira issues, read Confluence pages, track activity, and ask Rovo AI quest
 ## Quick Start
 
 ```bash
-git clone https://github.com/yourusername/cli_tools.git
+git clone https://github.com/trungtly/cli_tools.git
 cd cli_tools
 
 # Set up credentials (see each tool's README)
